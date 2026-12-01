@@ -1,77 +1,254 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WakeAI Terms of Use</title>
-    <style>
-        body { font-family: -apple-system, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
-        h1 { color: #6C63FF; }
-        h2 { margin-top: 30px; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>WakeAI Terms of Use</title>
+<style>
+  :root {
+    --violet: #5B5BD6;
+    --ink: #1a1a1f;
+    --muted: #5c5c68;
+    --rule: #e6e6ec;
+    --bg: #ffffff;
+    --note-bg: #f6f6fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --violet: #a9a9ff;
+      --ink: #ececf1;
+      --muted: #a8a8b3;
+      --rule: #2c2c34;
+      --bg: #121216;
+      --note-bg: #1c1c24;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 48px 20px 96px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: var(--ink);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .doclinks { font-size: 0.95rem; margin: 0 0 24px; }
+  .doclinks a { margin-right: 16px; }
+  h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: 0 0 8px;
+  }
+  .updated {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0 0 40px;
+  }
+  h2 {
+    font-size: 1.25rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 40px 0 12px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  h3 {
+    font-size: 1rem;
+    margin: 24px 0 8px;
+    color: var(--violet);
+  }
+  p, li { color: var(--ink); }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  strong { font-weight: 600; }
+  a { color: var(--violet); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--violet); outline-offset: 2px; border-radius: 2px; }
+  .note {
+    background: var(--note-bg);
+    border-left: 3px solid var(--violet);
+    padding: 16px 20px;
+    border-radius: 6px;
+    margin: 24px 0;
+  }
+  .note p { margin: 0; }
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+  footer a { margin-right: 16px; }
+</style>
 </head>
 <body>
-    <h1>WakeAI Terms of Use</h1>
-    <p>Last updated: July 2026</p>
+<div class="wrap">
 
-    <h2>1. Acceptance of Terms</h2>
-    <p>By downloading or using WakeAI you agree to these Terms of Use. If you do not agree, do not use the app.</p>
+<header>
+<nav class="doclinks" aria-label="WakeAI legal documents">
+  <a href="./">Privacy Policy</a>
+  <a href="terms" aria-current="page">Terms of Use</a>
+</nav>
+<h1>WakeAI Terms of Use</h1>
+<p class="updated">Last updated: December 2026</p>
+</header>
 
-    <h2>2. Description of Service</h2>
-    <p>WakeAI is a behavioural operating system that learns your patterns and helps manage your daily life through AI-powered alarms, reminders, calendar management, and behavioural insights.</p>
+<main>
 
-    <h2>3. Eligibility</h2>
-    <p>You must be at least 13 years old to use WakeAI. By using the app you confirm you meet this requirement.</p>
+<h2 id="about">1. About these terms</h2>
+<p>These Terms of Use (“Terms”) apply to your use of the WakeAI app and the services it connects to (“WakeAI”). WakeAI is provided by Abdullah Nadeem, an independent developer in the United Kingdom trading as WakeAI (“we”, “us”).</p>
+<p>Our business address is 45 Fitzroy Street, Fitzrovia, London W1T 6EB. Our email address is <a href="mailto:support@wakeai.online">support@wakeai.online</a>.</p>
+<p>Your licence to download and use the WakeAI app comes from Apple’s standard <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> (“Apple’s Standard EULA”). These Terms set out the conditions for WakeAI’s services, including your account, subscriptions, Aura and acceptable use. By using WakeAI you agree to them. If you don’t agree, please don’t use WakeAI.</p>
 
-    <h2>4. Subscriptions</h2>
-    <p>WakeAI offers free and paid subscription tiers. Paid subscriptions are processed through Apple's App Store and are subject to Apple's payment terms.</p>
-    <ul>
-        <li>Essential — $9.99/month or $2.99/week</li>
-        <li>Pro — $19.99/month or $5.99/week</li>
-        <li>All paid plans include a 3-day free trial for new subscribers</li>
-        <li>Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period</li>
-        <li>You can manage and cancel subscriptions in your Apple ID account settings</li>
-        <li>No refunds are provided for partial subscription periods</li>
-    </ul>
+<h2 id="service">2. What WakeAI does</h2>
+<p>WakeAI is a personal assistant for your day. Through Aura, its AI assistant, you can set alarms, reminders and calendar events in plain language, get departure alerts that tell you when to leave for an appointment, scan schedules from photos and documents, and see your day, your sleep and the weather in one place.</p>
+<p>Some features need permissions on your device, described in our <a href="./">Privacy Policy</a>, and some need a paid plan. We may add, change or remove features as we improve WakeAI. If a change significantly reduces what a paid plan includes, we will tell you before it takes effect, and you can cancel your subscription.</p>
 
-    <h2>5. Acceptable Use</h2>
-    <p>You agree not to:</p>
-    <ul>
-        <li>Use WakeAI for any unlawful purpose</li>
-        <li>Attempt to reverse engineer, decompile, or extract source code from the app</li>
-        <li>Use automated tools to access or scrape the app</li>
-        <li>Attempt to gain unauthorised access to any part of the service or its infrastructure</li>
-        <li>Use the app in any way that could damage, disable, or impair the service</li>
-    </ul>
+<h2 id="eligibility">3. Who can use WakeAI</h2>
+<p>You must be at least 18 years old to use WakeAI. WakeAI is not designed for children. If you are under 18, please don’t use WakeAI.</p>
 
-    <h2>6. AI Features</h2>
-    <p>WakeAI uses artificial intelligence to generate responses and suggestions. AI-generated content may not always be accurate. You are responsible for verifying any important information before acting on it. WakeAI is not responsible for decisions made based on AI suggestions.</p>
+<h2 id="account">4. Your account</h2>
+<p>When you first open WakeAI, an anonymous account is created so the app works straight away. From version 2.4, after onboarding you sign in with Apple or Google, which keeps your account if you change or reset your device. Versions 2.4 to 2.5 back up your alarms, reminders and departures to your account automatically; from version 2.6 they are backed up only if you agree to account backup, as our Privacy Policy describes. Please keep access to your Apple or Google account secure. Delete Account in the app applies to the WakeAI account you’re currently using (You → Account → Delete Account, or Settings → Account in version 2.5 and earlier; in versions before 2.4, contact us). If you haven’t signed in and can’t reach the account you want to delete, contact us (section 20) and we’ll help you with your options.</p>
 
-    <h2>7. Health and Safety</h2>
-    <p>WakeAI integrates with Apple HealthKit to display health data. WakeAI is not a medical device and does not provide medical advice. Do not rely on WakeAI for medical decisions. Always consult a qualified healthcare professional for health concerns.</p>
+<h2 id="plans">5. Plans and subscriptions</h2>
 
-    <h2>8. Privacy</h2>
-    <p>Your use of WakeAI is also governed by our Privacy Policy, available at https://abz119.github.io/wakeai-privacy. By using WakeAI you agree to the collection and use of data as described in the Privacy Policy.</p>
+<h3>Plans</h3>
+<p>WakeAI has a free plan and two paid plans, Essential and Pro. The free plan includes a daily allowance of AI messages, and alarms and reminders. What each plan includes, with its AI allowance and the paid plans’ current daily safety limit, is shown on the Plans screen in the app (version 2.6 and later), and the price is shown there and in Apple’s purchase sheet before you buy. “AI limits” below explains them in full, including the free plan’s daily safety limit.</p>
 
-    <h2>9. Intellectual Property</h2>
-    <p>All content, features, and functionality of WakeAI including but not limited to the behavioural engine, user interface, and branding are owned by WakeAI and protected by applicable intellectual property laws.</p>
+<h3>Prices and billing periods</h3>
+<p>Paid plans are auto-renewing subscriptions sold through the App Store. They are billed monthly, or yearly where the App Store offers a yearly plan. The price is shown in your local currency, including any applicable taxes, before you confirm, and prices can differ between countries. Payment is charged to your Apple ID account when you confirm your purchase.</p>
+<p>We may stop offering a plan or billing period to new subscribers, as we are doing with weekly plans. If you already have such a plan, it continues to renew until you cancel or change it.</p>
+<p>From version 2.6, a subscription is linked to the WakeAI account that was signed in when you bought it, and gives that account its plan. To use it with a different WakeAI account, follow the steps the app shows on the Plans screen, or contact us; we may ask for your Apple order ID.</p>
 
-    <h2>10. Disclaimer of Warranties</h2>
-    <p>WakeAI is provided on an "as is" and "as available" basis without warranties of any kind, either express or implied. We do not warrant that the service will be uninterrupted, error-free, or free of harmful components.</p>
+<h3>Free trials</h3>
+<p>A plan may come with a free trial for eligible new subscribers. Whether you are eligible, and how long the trial lasts, are shown before you confirm. Unless you cancel at least 24 hours before the trial ends, your subscription starts and you are charged when the trial ends. Any unused part of a free trial ends if you buy a subscription.</p>
 
-    <h2>11. Limitation of Liability</h2>
-    <p>To the maximum extent permitted by law, WakeAI shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the app, including but not limited to missed alarms, missed appointments, or decisions made based on AI suggestions.</p>
+<h3>Renewal</h3>
+<p>Subscriptions renew automatically at the end of each billing period unless you cancel at least 24 hours before the period ends. Your Apple ID account is charged for the renewal within the 24 hours before the current period ends.</p>
 
-    <h2>12. Termination</h2>
-    <p>We reserve the right to suspend or terminate your access to WakeAI at any time for violation of these terms or for any other reason at our discretion.</p>
+<h3>Cancelling</h3>
+<p>You can manage or cancel your subscription at any time in your Apple ID’s subscription settings (on iPhone: Settings → your name → Subscriptions), or from Manage Subscription on the app’s Plans screen. Cancelling stops the next renewal, and you keep your plan until the end of the period you have paid for. <strong>Deleting the app or your WakeAI account does not cancel a subscription</strong>: please cancel it with Apple.</p>
 
-    <h2>13. Changes to Terms</h2>
-    <p>We may update these terms from time to time. Continued use of the app after changes constitutes acceptance of the updated terms.</p>
+<h3>Changing plan</h3>
+<p>You can move between plans (and billing periods, where more than one is offered) on the Plans screen. Apple’s rules decide whether a change starts straight away or at your next renewal, and the Plans screen shows which applies where it can.</p>
 
-    <h2>14. Governing Law</h2>
-    <p>These terms are governed by the laws of England and Wales. Any disputes shall be subject to the exclusive jurisdiction of the courts of England and Wales.</p>
+<h3>Price changes</h3>
+<p>If the price of your subscription changes, Apple will tell you in advance and, where required, ask for your agreement before charging the new price.</p>
 
-    <h2>15. Contact</h2>
-    <p>For questions about these terms contact: hello@wakeai.online</p>
+<h3>Refunds and your rights</h3>
+<p>Payments are taken by Apple, so refund requests are made to Apple (at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>) and handled under Apple’s policies, including any right you have to cancel a purchase within 14 days. If WakeAI is faulty or not as described, you may also have rights to a repair, a replacement or a refund under consumer law. Nothing in these Terms affects your statutory rights.</p>
+
+<h3>Restoring purchases</h3>
+<p>If you reinstall WakeAI or move to a new device, use Restore Purchases on the Plans screen while signed in to the same Apple ID.</p>
+
+<h3 id="ai-limits">AI limits</h3>
+<p>Aura’s AI features have two kinds of limit. <strong>Allowances</strong> are part of what a plan includes. <strong>Daily safety limits</strong> keep WakeAI working for everyone: they cap how many AI attempts an account can make in a day. A safety limit is the most you can use, not a promise of a number of answers. This section describes the allowances and limits that apply now. From version 2.6, the Plans screen in the app shows each plan’s allowance and the paid plans’ daily safety limit.</p>
+<p><strong>Allowances.</strong></p>
+<ul>
+  <li><strong>Free:</strong> 10 AI messages a day. Scans aren’t included.</li>
+  <li><strong>Essential:</strong> 3 document or photo scans in each 2-week period; each scan also counts toward the daily safety limit. Chat on Essential has no allowance; it counts toward the daily safety limit.</li>
+  <li><strong>Pro:</strong> no allowance for chat or scans; each counts toward the daily safety limit.</li>
+  <li><strong>Setup:</strong> on every plan, one request to Aura while you set up WakeAI, separate from the free plan’s messages. Once it has been used, setup requests are sent as ordinary messages.</li>
+</ul>
+<p><strong>When an allowance is used.</strong> From version 2.6:</p>
+<ul>
+  <li><strong>A free message</strong> counts toward the free plan’s 10 once Aura has finished answering it, even if the answer then doesn’t reach your device: for example, because your connection dropped or the app was closed as the finished answer was being sent, or because the app set the answer aside when something changed while Aura was answering, such as your schedule or the account you’re signed in to. A message Aura doesn’t finish answering doesn’t count toward the 10.</li>
+  <li><strong>An Essential scan</strong> counts toward the 3 once WakeAI sends it to Aura, even if you then leave the app or the answer doesn’t reach your device. It doesn’t count if our AI provider can’t answer it: for example, if the provider is unavailable, too busy or too slow, refuses WakeAI’s request or declines this one, or sends back an answer that can’t be read. A scan that WakeAI turns away before sending it to Aura doesn’t count either. It still counts in the rare case that WakeAI’s own server fails after sending it to Aura.</li>
+  <li><strong>The setup request</strong> is used once WakeAI sends it to Aura, even if Aura can’t answer it. A setup request that WakeAI turns away before sending it isn’t used.</li>
+</ul>
+<p>WakeAI doesn’t keep a copy of an answer that didn’t reach your device, so it can’t send it again, and an allowance that was used isn’t given back. When the app can tell that an answer was lost, it tells you what WakeAI’s records show. Sending a request again is a new request, and it counts like any other. This section is about AI allowances and limits, not payments: subscription payments and refunds are covered under “Refunds and your rights” above, and nothing in this section affects your statutory rights.</p>
+<p><strong>Daily safety limits.</strong> At present, an account on Essential or Pro can make up to 200 AI attempts a day, for chat and scans together, and an account on the free plan up to 25. Accounts whose plan comes from a test purchase, such as in TestFlight, have lower limits. An attempt is a request to Aura, such as a chat message, a scan or the request made while you set up WakeAI, that WakeAI’s server accepts. It counts toward the safety limit as soon as it is accepted, whether or not an answer reaches you and whether or not it uses an allowance. So some unsuccessful attempts count: for example, when our AI provider can’t answer or declines the request, a reply can’t be read, the service is too busy to finish it, or the connection drops while Aura is answering. Sending a message again after it failed is a new attempt. A request that WakeAI turns away before accepting it, for example because a daily limit has already been reached, doesn’t count. We may also limit how many unsuccessful attempts an account can make in a day.</p>
+<p><strong>When limits reset.</strong> Daily safety limits, and from version 2.6 the free plan’s daily messages, reset at 00:00 UTC (Coordinated Universal Time). In the UK that is midnight while the clocks are on Greenwich Mean Time, from late October to late March, and 1am during British Summer Time. The app shows reset times in your own time zone, with “00:00 UTC” beside them. Essential’s scan period lasts 14 days from the first scan that uses one of its 3; once all 3 are used, the app shows how many days are left. A reset doesn’t guarantee that Aura’s AI is available: shared safeguards or an outage may still pause it.</p>
+<p><strong>Shared safeguards.</strong> Some safeguards protect WakeAI for everyone, so they are shared between accounts. They can include limits on how fast requests can be sent, a service-wide daily limit on AI attempts with part of it kept for paid plans, a shared daily limit for free accounts, and spending limits with our AI provider. If one is reached, Aura’s AI features may pause before you reach your own allowance or safety limit, for you, for some accounts or for everyone, while that safeguard stands. If you try to use Aura while its AI is paused, it tells you. Alarms, Plan, widgets and the reminders and departures you already have keep working. New reminders and departures are made with Aura, so they can’t be made while its AI is paused; you can still set an alarm yourself.</p>
+<p><strong>Accounts that share limits.</strong> Allowances and daily safety limits apply to each WakeAI account. When WakeAI joins two accounts’ usage, for example when you sign in to an existing account on a device that was using another one, or when a subscription moves between your accounts, the two share one set of allowances and limits from then on.</p>
+<p><strong>Earlier versions of the app.</strong> Versions 2.5 and earlier describe the paid plans without these limits, and the daily safety limits above and the rules under “When an allowance is used” don’t apply to them. On those versions, the app checks your subscription with Apple on your device, as before: the free plan’s 10 messages and Essential’s 3 scans are counted there, and the free messages reset at midnight in your device’s time zone. Their requests to Aura go through a separate service, whose own safeguards, including a daily cap on how many requests an account can make, may also pause Aura’s AI. From version 2.6, our server checks your subscription with Apple, and the rules in this section apply. Aura on versions earlier than 2.6.0 will be retired after 2.6.0 is available to download. Update WakeAI from the App Store to keep using Aura for messages, document scans, and creating reminders, departures or calendar events. Your saved alarms and reminders will still work.</p>
+<p>We may change these allowances and limits. When we do, we’ll update this section, and the Plans screen in the latest version of the app will show the change. Section 2 explains what happens if a change significantly reduces what a paid plan includes.</p>
+
+<h2 id="aura">6. Aura and AI</h2>
+<p>Aura is an AI assistant, not a person. It uses an AI model provided by Anthropic to understand what you ask and to reply. From version 2.6, before you first use Aura, the app tells you what it shares with Anthropic and asks your permission.</p>
+<p>AI can make mistakes. Aura may misunderstand a request, pick the wrong date, time, place or kind of item, misread a scanned document, or say something that is not accurate. Aura tells you what it has set and may ask you to confirm when a request is unclear, but please check the alarms, reminders, events and departures it creates or changes, especially anything important.</p>
+<p>Aura’s replies are general information. They are not professional advice, such as medical, legal or financial advice.</p>
+
+<h2 id="alerts">7. Alarms, reminders and departure alerts</h2>
+<p>We work hard to deliver alarms, reminders and departure alerts on time, but they also depend on things we don’t control. These include your device’s settings (notifications, Focus, silent mode and volume, Background App Refresh and location permissions), its battery and connection, the version of iOS it runs (alarms use Apple’s AlarmKit on iOS 26 and later when you allow it, and notifications otherwise), and Apple’s services.</p>
+<p>Travel times and leave times are estimates, based on Apple Maps, and can be wrong because of traffic, disruption or the route you take. For anything where being late would matter, such as a flight, a medical appointment or medication, please allow extra time and keep another reminder.</p>
+<p>Don’t use WakeAI while driving, or in any way that distracts you from the road.</p>
+
+<h2 id="health">8. Health and wellbeing</h2>
+<p>WakeAI can show sleep information from Apple Health. It is for general information only. WakeAI is not a medical device and does not diagnose, treat or give medical advice. Talk to a qualified healthcare professional about any health concern, and don’t rely on WakeAI alone to remember medication or medical care. Our <a href="./">Privacy Policy</a> explains how we handle any health details you choose to tell Aura.</p>
+
+<h2 id="content">9. Your content</h2>
+<p>You keep ownership of what you put into WakeAI, such as your messages, alarms, reminders, events, places and scans (“your content”). You allow us to store, process and send your content only to provide WakeAI to you, as our <a href="./">Privacy Policy</a> describes, including through our service providers such as Anthropic. Please only add content you have the right to use, such as a document you scan, and take care with other people’s personal details.</p>
+
+<h2 id="acceptable-use">10. Acceptable use</h2>
+<p>You agree not to:</p>
+<ul>
+  <li>use WakeAI for any unlawful purpose, or to harm or harass anyone</li>
+  <li>try to make Aura produce unlawful or harmful material, or get round its safeguards</li>
+  <li>reverse engineer, decompile or extract source code from the app, except where the law allows it</li>
+  <li>use bots, scripts or other automated tools to access WakeAI or its servers, or to scrape it</li>
+  <li>try to gain unauthorised access to any part of WakeAI or its infrastructure, or test its security without our permission</li>
+  <li>get round plan limits, or share or resell access to a paid plan</li>
+  <li>use WakeAI in any way that could damage, disable, overload or impair it</li>
+</ul>
+
+<h2 id="third-parties">11. Services from other companies</h2>
+<p>WakeAI relies on services from other companies, including Apple (the App Store, sign-in, maps, weather, speech recognition and Apple Health), Google (sign-in) and Anthropic (AI). Their own terms apply to your use of their services, and we are not responsible for their availability.</p>
+
+<h2 id="apple">12. Apple</h2>
+<p>These Terms are between you and us. Apple is not a party to them and is not responsible for WakeAI’s services or content; please contact us for support. We, not Apple, are responsible for WakeAI’s services and for dealing with any claims about them.</p>
+<p>Apple’s Standard EULA governs your licence to the app itself, including the rules on how you may use it and on export. Purchases you make through the App Store are also subject to Apple’s own terms.</p>
+
+<h2 id="ip">13. Intellectual property</h2>
+<p>WakeAI, including its software, design and branding, belongs to us or our licensors. Your licence to use the app is granted under Apple’s Standard EULA (section 1), and these Terms don’t give you any other rights in WakeAI.</p>
+
+<h2 id="liability">14. Our responsibility to you</h2>
+<p>We provide WakeAI with reasonable care and skill. If WakeAI is faulty or not as described, you have legal rights, and nothing in these Terms limits them.</p>
+<p>We are responsible for loss or damage you suffer that is a foreseeable result of our breaking these Terms or failing to use reasonable care and skill. We are not responsible for loss or damage that is not foreseeable. WakeAI is for personal use, and we are not responsible for any loss of profit, business or business opportunity.</p>
+<p>Because alarms, alerts and travel times depend on things we don’t control (section 7), please don’t rely on WakeAI alone where missing something would cause you serious loss.</p>
+<p>If digital content we supply damages a device or digital content belonging to you because we did not use reasonable care and skill, we will either repair the damage or pay you compensation.</p>
+<p>We do not exclude or limit our liability where the law does not allow it, including for death or personal injury caused by our negligence, or for fraud or fraudulent misrepresentation.</p>
+
+<h2 id="ending">15. Ending your use of WakeAI</h2>
+<p>You can stop using WakeAI at any time, and delete your account as section 4 describes. Remember to cancel any subscription with Apple.</p>
+<p>We may suspend or end your access if you seriously or repeatedly break these Terms, if we need to in order to comply with the law, or to protect WakeAI or its users. Where it is reasonable to do so, we will tell you first and explain why.</p>
+<p>If we decide to stop providing WakeAI, we will give you reasonable notice in advance.</p>
+
+<h2 id="changes">16. Changes to these Terms</h2>
+<p>We may update these Terms, for example to reflect changes to WakeAI, our plans or the law. We will change the date at the top of this page and, for significant changes, take reasonable steps to tell you before they take effect, for example in the app’s release notes. If you don’t agree with a change, you can stop using WakeAI and cancel your subscription.</p>
+
+<h2 id="privacy">17. Privacy</h2>
+<p>Our <a href="./">Privacy Policy</a> explains what personal data we collect, how we use it and your rights over it.</p>
+
+<h2 id="law">18. Governing law</h2>
+<p>These Terms are governed by the law of England and Wales. You can bring proceedings about them in the courts of England and Wales or, if you live in Scotland or Northern Ireland, in the courts where you live. If you live in the European Union, you also keep the protection of the mandatory consumer laws of the country where you live. Apple’s Standard EULA has its own governing-law terms for the licence to the app.</p>
+
+<h2 id="general">19. General</h2>
+<p>If a court finds part of these Terms unenforceable, the rest stays in effect. We may transfer our rights and obligations under these Terms to someone who takes over WakeAI; we will tell you, and it will not reduce your rights. You may not transfer your rights under these Terms to anyone else.</p>
+
+<h2 id="contact">20. Contact</h2>
+<p>For questions or complaints about these Terms or WakeAI, contact us:</p>
+<ul>
+  <li>by email at <a href="mailto:support@wakeai.online">support@wakeai.online</a>;</li>
+  <li>by post at WakeAI, 45 Fitzroy Street, Fitzrovia, London W1T 6EB.</li>
+</ul>
+
+</main>
+
+<footer>
+<a href="./">Privacy Policy</a>
+<a href="terms">Terms of Use</a>
+<p>WakeAI</p>
+</footer>
+
+</div>
 </body>
 </html>
