@@ -98,7 +98,7 @@
   <a href="terms">Terms of Use</a>
 </nav>
 <h1>WakeAI Privacy Policy</h1>
-<p class="updated">Last updated: December 2026</p>
+<p class="updated">Last updated: 5 December 2026</p>
 </header>
 
 <main>
@@ -132,12 +132,12 @@
       <li>Aura’s replies can include the titles and times of your calendar events, reminders, alarms and departures, and the address of a destination you chose.</li>
       <li>Text from a scanned document or photo is not saved.</li>
       <li>Messages you send from the Ask Aura sheet on other screens, or while setting up the app, are sent to Anthropic for a reply but are not saved to your chat history. On iPhone Duo, Ask Aura opens Aura’s own conversation, so messages sent from it are saved to your chat history like any other message to Aura.</li>
+      <li>Older versions of WakeAI saved your chat with Aura without asking you to agree first. On or after 4 January 2027, we’ll delete chat saved by those versions from your WakeAI account if there’s no active Aura agreement on your account when the cleanup runs. Chat saved after you agree in WakeAI 2.6 isn’t affected.</li>
     </ul>
   </li>
   <li><strong>Memories</strong> — things about your schedule, routines and preferences that you confirm Aura should remember, used to personalise its replies.
     <ul>
-      <li>Facts saved automatically by earlier versions of the app stay in your account, marked for your review, until you confirm, edit or delete them (You → Account → Memories).</li>
-      <li>Only confirmed memories are used.</li>
+      <li>Older versions of WakeAI could save memories without asking you to confirm them. You can review, confirm, edit or delete them in You → Account → Memories. WakeAI 2.6.0 only uses memories you’ve confirmed. On or after 4 January 2027, we’ll delete any of these older memories that are still unconfirmed if your account has no active Aura agreement when the cleanup runs.</li>
       <li>From version 2.6, memories, including facts earlier versions saved that you haven’t reviewed, are deleted when a withdrawal of Aura’s permission is applied (see “Your agreement for Aura”).</li>
     </ul>
   </li>
@@ -223,6 +223,7 @@ Apple’s reference for the subscription; the plan; its status, renewal and expi
 <p><strong>Across devices.</strong> Cloud access is set on each device: a device with it off isn’t asked, backed up or restored. Updates can fail or wait (offline, or until you review a changed backup in Backup &amp; Restore), so the backup can be behind a device. Signing in on a device with no alarms, reminders or departures restores the backup there; otherwise WakeAI asks whether to restore, merge, keep the device’s data or leave both unchanged. If the backup can’t be checked, nothing is restored or uploaded.</p>
 <p><strong>The record of your choice.</strong> For each applied answer we record whether you agreed, when, the wording shown (its version and a one-way code of the exact words), where you answered and the app’s version and build, with a note of each request and its outcome. It stays with your account in our database (hosted by Supabase), outside your backup and never sent to Anthropic, until you delete your account, even after Delete Backup or Clear All Data.</p>
 <p><strong>Backups from earlier versions.</strong> Versions 2.4 to 2.5 back up without asking, and an earlier version using your account can keep doing so while no backup choice is recorded for it. If your account has a backup from an earlier version and no backup choice is recorded, WakeAI 2.6 asks whether you want to keep it. Until you answer, version 2.6 neither updates nor restores it, and it stays in your account.</p>
+<p>Versions 2.4 through 2.5.3 of WakeAI could back up your alarms, reminders and departures to your WakeAI account without asking. To keep that backup, update to WakeAI 2.6, open the app with cloud access on and choose <strong>Agree and Keep Backup</strong> when asked. On or after 5 March 2027, we’ll delete the older backup if there’s still no backup choice recorded for your account. This removes the copy you could restore from your WakeAI account. The items on your devices stay.</p>
 
 <h2 id="permissions">Permissions on your iPhone</h2>
 <p>WakeAI asks iOS for a permission only when a feature needs it. You can change any of them at any time in your iPhone’s Settings.</p>
@@ -322,9 +323,9 @@ Apple’s reference for the subscription; the plan; its status, renewal and expi
 
 <h2 id="retention">How long we keep it</h2>
 <ul>
-  <li><strong>Chat messages:</strong> WakeAI keeps up to 30 of your most recent chat messages in your account. As new messages are saved, older ones are deleted to keep the account within that limit. Your saved chat is deleted when a withdrawal of Aura’s permission is applied, when you erase it with Clear All Data, or when you delete your account.</li>
-  <li><strong>Memories:</strong> kept until you delete them, a withdrawal of Aura’s permission is applied, you erase them with Clear All Data, or you delete your account.</li>
-  <li><strong>Account backup:</strong> kept until it is deleted by Delete Backup or Turn Off and Delete (once applied), by Clear All Data, or with your account. <strong>Departure events in your account backup are limited to roughly the last 30 days</strong> (and those still to come). Older ones are kept on your device (and in its own backups), not on our servers. For backups made by earlier versions, see “Your account backup”.</li>
+  <li><strong>Chat messages:</strong> WakeAI keeps up to 30 of your most recent chat messages in your account. As new messages are saved, older ones are deleted to keep the account within that limit. Your saved chat is deleted when a withdrawal of Aura’s permission is applied, when you erase it with Clear All Data, or when you delete your account. Chat saved by earlier versions is deleted on or after 4 January 2027 if your account has no active Aura agreement (see “Stored on our servers”).</li>
+  <li><strong>Memories:</strong> kept until you delete them, a withdrawal of Aura’s permission is applied, you erase them with Clear All Data, or you delete your account. Older memories that are still unconfirmed are deleted on or after 4 January 2027 if your account has no active Aura agreement (see “Stored on our servers”).</li>
+  <li><strong>Account backup:</strong> kept until it is deleted by Delete Backup or Turn Off and Delete (once applied), by Clear All Data, or with your account. <strong>Departure events in your account backup are limited to roughly the last 30 days</strong> (and those still to come). Older ones are kept on your device (and in its own backups), not on our servers. For backups made by earlier versions, see “Your account backup”. A backup made by an earlier version is deleted on or after 5 March 2027 if no backup choice has been recorded for your account by then.</li>
   <li><strong>Usage events from earlier versions:</strong> kept until you delete your account, or erase them with Clear All Data in version 2.6 or later.</li>
   <li><strong>The record of your agreement for Aura, with the notes of withdrawal requests:</strong> while your account exists, including after Clear All Data. It is removed when your account is deleted.</li>
   <li><strong>The record of your account backup choice, with the notes of its requests:</strong> while your account exists, including after you delete your backup and after Clear All Data. It is removed when your account is deleted.</li>
